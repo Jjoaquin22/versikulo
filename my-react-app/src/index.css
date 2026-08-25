@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Libre+Baskerville:wght@400;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #183b3b;
+  background: #f3efe5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(circle at top right, #d6e7df 0, transparent 38%), #f3efe5;
+}
+
+button {
+  font: inherit;
+}
+
+.app-shell {
+  width: min(100% - 2rem, 760px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: clamp(4rem, 12vh, 8rem) 0 3rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  color: #183b3b;
+  font-family: 'Libre Baskerville', serif;
+  font-size: clamp(2rem, 6vw, 3.6rem);
+  line-height: 1.15;
+}
+
+.subtitle {
+  margin: 1rem 0 2rem;
+  color: #60716b;
+  font-size: 1.05rem;
+}
+
+.generate-button {
+  margin-top: 10%;
+  padding: 0.85rem 1.35rem;
+  border: 0;
+  border-radius: 999px;
+  background: #d97745;
+  color: #fffaf2;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+.generate-button:hover:not(:disabled) {
+  background: #bf5f35;
+  transform: translateY(-2px);
+}
+
+.generate-button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.verse-card {
+  margin: 3rem auto 0;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border: 1px solid #d4ded6;
+  border-radius: 8px;
+  background: rgba(255, 252, 245, 0.88);
+  box-shadow: 0 18px 50px rgba(24, 59, 59, 0.1);
+  animation: reveal 350ms ease both;
+}
+
+.verse-label {
+  color: #d97745;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.verse-text {
+  margin: 1.25rem 0;
+  color: #263f3c;
+  font-family: 'Libre Baskerville', serif;
+  font-size: clamp(1.1rem, 3vw, 1.45rem);
+  line-height: 1.8;
+}
+
+.verse-reference {
+  margin: 0;
+  color: #60716b;
+  font-weight: 700;
+}
+
+.error-message {
+  color: #a23e32;
+  font-weight: 500;
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
